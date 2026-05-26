@@ -1,0 +1,12 @@
+{
+  "name": "ts-app",
+  "version": "1.0.0",
+  "description": "Multi-tenant user management app. React + NestJS + MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,114 @@
+.page h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.addForm {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.addForm h2 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.field label {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.error {
+  font-size: 0.8125rem;
+  color: var(--danger);
+}
+
+.globalError {
+  font-size: 0.875rem;
+  color: var(--danger);
+  margin-top: 0.5rem;
+}
+
+.formActions {
+  margin-top: 1rem;
+}
+
+.addBtn {
+  background: var(--primary);
+  color: #fff;
+  font-weight: 500;
+}
+
+.addBtn:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.table th {
+  text-align: left;
+  padding: 0.625rem 1rem;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+}
+
+.table td {
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:nth-child(odd) td {
+  background: var(--bg);
+}
+
+.table tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--bg-surface) 40%, var(--bg));
+}
+
+.table tbody tr:hover td {
+  background: color-mix(in srgb, var(--primary) 8%, transparent);
+}
+
+.statusMsg {
+  color: var(--text-muted);
+  padding: 1rem 0;
+}
+
+.errorMsg {
+  color: var(--danger);
+  padding: 1rem 0;
+}
